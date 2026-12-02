@@ -121,6 +121,13 @@ def main():
                 f'<div class="section-title">{esc(sec["label"])}</div>'
                 f'<div class="words">{"".join(words_html)}</div>'
             )
+        mistakes_html = (
+            '<div class="mistakes">'
+            '<div class="mistakes-title">错字汇总</div>'
+            '<div class="mistake-line"></div>'
+            '<div class="mistake-line"></div>'
+            '</div>'
+        )
         pages_html.append(
             f'<section class="page">'
             f'<div class="head"><h1>{esc(u["unit_name"])} 词语听写</h1>'
@@ -129,7 +136,7 @@ def main():
             f'<span class="field">用时：<span class="line time-line"></span></span>'
             f'<span class="field">成绩：<span class="line score-line"></span></span>'
             f'</div></div>'
-            f'{"".join(sections_html)}</section>'
+            f'{"".join(sections_html)}{mistakes_html}</section>'
         )
 
     # ===== 末尾答案页（家长批改对照） =====
@@ -183,6 +190,10 @@ def main():
   .line{{ display:inline-block; width:130px; border-bottom:1px solid #333; height:20px; }}
   .score-line{{ width:80px; }}
   .time-line{{ width:70px; }}
+  .mistakes{{ margin-top:12px; break-inside:avoid; page-break-inside:avoid; }}
+  .mistakes-title{{ font-size:15px; font-weight:700; margin:10px 0 8px; padding-left:8px; border-left:4px solid #e08a3c;
+                  break-after:avoid; page-break-after:avoid; }}
+  .mistake-line{{ border-bottom:1px solid #333; height:13mm; margin-bottom:6px; }}
   .ans-unit{{ margin-bottom:6px; }}
   .ans-unit-title{{ font-size:16px; font-weight:700; margin:10px 0 4px; color:#2c5f8a; border-left:4px solid #4a90d9; padding-left:8px; }}
   .ans-sec{{ font-size:14px; line-height:1.9; padding-left:8px; break-inside:avoid; page-break-inside:avoid; }}
