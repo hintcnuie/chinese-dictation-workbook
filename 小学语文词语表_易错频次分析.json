@@ -259,7 +259,13 @@
             }
           ],
           "lesson_num": 2
-        },
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "unit_name": "第二单元",
+      "sections": [
         {
           "type": "lesson",
           "label": "第4课",
@@ -595,7 +601,7 @@
         },
         {
           "type": "yuandi",
-          "label": "第一单元语文园地",
+          "label": "第二单元语文园地",
           "words": [
             {
               "word": "提纲",
@@ -684,8 +690,8 @@
       ]
     },
     {
-      "unit": 2,
-      "unit_name": "第二单元",
+      "unit": 3,
+      "unit_name": "第三单元",
       "sections": [
         {
           "type": "lesson",
@@ -914,7 +920,13 @@
             }
           ],
           "lesson_num": 10
-        },
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "unit_name": "第四单元",
+      "sections": [
         {
           "type": "lesson",
           "label": "第11课",
@@ -1180,7 +1192,7 @@
         },
         {
           "type": "yuandi",
-          "label": "第二单元语文园地",
+          "label": "第四单元语文园地",
           "words": [
             {
               "word": "花卉",
@@ -1248,8 +1260,8 @@
       ]
     },
     {
-      "unit": 3,
-      "unit_name": "第三单元",
+      "unit": 5,
+      "unit_name": "第五单元",
       "sections": [
         {
           "type": "lesson",
@@ -1483,7 +1495,13 @@
             }
           ],
           "lesson_num": 16
-        },
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "unit_name": "第六单元",
+      "sections": [
         {
           "type": "lesson",
           "label": "第17课",
@@ -1765,7 +1783,7 @@
         },
         {
           "type": "yuandi",
-          "label": "第三单元语文园地",
+          "label": "第六单元语文园地",
           "words": [
             {
               "word": "陵寝",
@@ -1803,8 +1821,8 @@
       ]
     },
     {
-      "unit": 4,
-      "unit_name": "第四单元",
+      "unit": 7,
+      "unit_name": "第七单元",
       "sections": [
         {
           "type": "lesson",
@@ -2072,7 +2090,7 @@
         },
         {
           "type": "yuandi",
-          "label": "第四单元语文园地",
+          "label": "第七单元语文园地",
           "words": [
             {
               "word": "韭菜",
@@ -2139,8 +2157,8 @@
       ]
     },
     {
-      "unit": 5,
-      "unit_name": "第五单元",
+      "unit": 8,
+      "unit_name": "第八单元",
       "sections": [
         {
           "type": "lesson",

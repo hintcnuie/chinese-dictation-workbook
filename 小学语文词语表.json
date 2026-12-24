@@ -1,6 +1,6 @@
 {
   "title": "小学语文词语表",
-  "description": "按课本词语表整理，以语文园地作为单元分割；课号保留课本印刷编号。",
+  "description": "按2024修订版四年级上册目录划分8个单元；课次按目录范围归属，语文园地按词语表印刷位置归入本单元。略读课、古诗、文言文及词语表未收录的园地不产生词条。",
   "total_words": 220,
   "units": [
     {
@@ -43,7 +43,13 @@
             "怀抱",
             "沉睡"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "unit_name": "第二单元",
+      "sections": [
         {
           "type": "lesson",
           "lesson_num": 4,
@@ -98,7 +104,7 @@
         },
         {
           "type": "yuandi",
-          "label": "第一单元语文园地",
+          "label": "第二单元语文园地",
           "words": [
             "提纲",
             "生锈",
@@ -113,8 +119,8 @@
       ]
     },
     {
-      "unit": 2,
-      "unit_name": "第二单元",
+      "unit": 3,
+      "unit_name": "第三单元",
       "sections": [
         {
           "type": "lesson",
@@ -151,7 +157,13 @@
             "重要",
             "增长"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "unit_name": "第四单元",
+      "sections": [
         {
           "type": "lesson",
           "lesson_num": 11,
@@ -192,7 +204,7 @@
         },
         {
           "type": "yuandi",
-          "label": "第二单元语文园地",
+          "label": "第四单元语文园地",
           "words": [
             "花卉",
             "玫瑰",
@@ -205,8 +217,8 @@
       ]
     },
     {
-      "unit": 3,
-      "unit_name": "第三单元",
+      "unit": 5,
+      "unit_name": "第五单元",
       "sections": [
         {
           "type": "lesson",
@@ -242,7 +254,13 @@
             "笑呵呵",
             "鼓舞"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "unit_name": "第六单元",
+      "sections": [
         {
           "type": "lesson",
           "lesson_num": 17,
@@ -285,7 +303,7 @@
         },
         {
           "type": "yuandi",
-          "label": "第三单元语文园地",
+          "label": "第六单元语文园地",
           "words": [
             "陵寝",
             "景观",
@@ -295,8 +313,8 @@
       ]
     },
     {
-      "unit": 4,
-      "unit_name": "第四单元",
+      "unit": 7,
+      "unit_name": "第七单元",
       "sections": [
         {
           "type": "lesson",
@@ -338,7 +356,7 @@
         },
         {
           "type": "yuandi",
-          "label": "第四单元语文园地",
+          "label": "第七单元语文园地",
           "words": [
             "韭菜",
             "芹菜",
@@ -351,8 +369,8 @@
       ]
     },
     {
-      "unit": 5,
-      "unit_name": "第五单元",
+      "unit": 8,
+      "unit_name": "第八单元",
       "sections": [
         {
           "type": "lesson",

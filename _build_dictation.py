@@ -2,7 +2,7 @@
 """读取《小学语文词语表.json》，附拼音，生成田字格听写页 HTML（每单元一页，可打印）。"""
 import json, os, html, sys
 
-BASE_DIR = "/Users/Think/Desktop-Local/11/作业"
+BASE_DIR = "/Users/Think/本地桌面/11/作业"
 BASE_JSON = os.path.join(BASE_DIR, "小学语文词语表.json")
 OUT_HTML = os.path.join(BASE_DIR, "听写页.html")
 
@@ -181,27 +181,27 @@ def main():
   .toolbar{{ max-width:210mm; margin:0 auto 14px; display:flex; justify-content:flex-end; padding:0 4mm; }}
   .btn{{ padding:8px 20px; border:0; border-radius:6px; background:#4a90d9; color:#fff; font-size:15px; cursor:pointer; }}
   .btn:hover{{ background:#357ab8; }}
-  .page{{ width:210mm; min-height:297mm; margin:0 auto 16px; background:#fff; padding:12mm 12mm;
+  .page{{ width:210mm; min-height:297mm; margin:0 auto 16px; background:#fff; padding:9mm 12mm;
          box-shadow:0 2px 12px rgba(0,0,0,.18); page-break-after:always; break-after:page; position:relative; }}
   .page:last-child{{ page-break-after:auto; break-after:auto; }}
-  .head h1{{ text-align:center; font-size:22px; letter-spacing:4px; margin-bottom:8px; }}
-  .meta{{ display:flex; justify-content:space-between; align-items:flex-end; font-size:15px; margin-bottom:10px; gap:20px; }}
+  .head h1{{ text-align:center; font-size:22px; letter-spacing:4px; margin-bottom:6px; }}
+  .meta{{ display:flex; justify-content:space-between; align-items:flex-end; font-size:15px; margin-bottom:8px; gap:20px; }}
   .field{{ display:inline-flex; align-items:flex-end; gap:6px; }}
   .line{{ display:inline-block; width:130px; border-bottom:1px solid #333; height:20px; }}
   .score-line{{ width:80px; }}
   .time-line{{ width:70px; }}
-  .mistakes{{ margin-top:12px; break-inside:avoid; page-break-inside:avoid; }}
-  .mistakes-title{{ font-size:15px; font-weight:700; margin:10px 0 8px; padding-left:8px; border-left:4px solid #e08a3c;
+  .mistakes{{ margin-top:8px; break-inside:avoid; page-break-inside:avoid; }}
+  .mistakes-title{{ font-size:15px; font-weight:700; margin:6px 0 5px; padding-left:8px; border-left:4px solid #e08a3c;
                   break-after:avoid; page-break-after:avoid; }}
-  .mistake-line{{ border-bottom:1px solid #333; height:13mm; margin-bottom:6px; }}
+  .mistake-line{{ border-bottom:1px solid #333; height:10mm; margin-bottom:3mm; }}
   .ans-unit{{ margin-bottom:6px; }}
   .ans-unit-title{{ font-size:16px; font-weight:700; margin:10px 0 4px; color:#2c5f8a; border-left:4px solid #4a90d9; padding-left:8px; }}
   .ans-sec{{ font-size:14px; line-height:1.9; padding-left:8px; break-inside:avoid; page-break-inside:avoid; }}
   .ans-label{{ font-weight:700; color:#444; margin-right:6px; }}
   .ans-words{{ color:#222; }}
-  .section-title{{ font-size:15px; font-weight:700; margin:9px 0 6px; padding-left:8px; border-left:4px solid #4a90d9;
+  .section-title{{ font-size:15px; font-weight:700; margin:6px 0 4px; padding-left:8px; border-left:4px solid #4a90d9;
                   break-after:avoid; page-break-after:avoid; }}
-  .words{{ display:flex; flex-wrap:wrap; gap:6mm 4mm; }}
+  .words{{ display:flex; flex-wrap:wrap; gap:3.5mm 4mm; }}
   .word{{ display:inline-flex; flex-direction:column; break-inside:avoid; page-break-inside:avoid; }}
   .chars{{ display:flex; gap:0; }}
   .ch{{ display:inline-flex; flex-direction:column; align-items:center; }}
