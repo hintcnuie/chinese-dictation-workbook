@@ -2013,17 +2013,6 @@
               "explanation": ""
             },
             {
-              "word": "通情达理",
-              "difficulty": "中等",
-              "error_types": [
-                "词义易混",
-                "不易掌握"
-              ],
-              "risk": "中",
-              "analysis": "成语，说话做事合乎情理、懂事理。",
-              "explanation": "通晓人情，明白道理。例：他是个通情达理的人，不会为难你。"
-            },
-            {
               "word": "充分",
               "difficulty": "中等",
               "error_types": [
@@ -2074,6 +2063,17 @@
               "risk": "高",
               "analysis": "“候”单人+侯右，容易少写一竖写成“侯”；等待。",
               "explanation": "候是等待，中间有一竖；侯是封侯的侯，没有竖。等候就是等待。口诀：有人等（候），没竖封侯（侯）。"
+            },
+            {
+              "word": "通情达理",
+              "difficulty": "中等",
+              "error_types": [
+                "词义易混",
+                "不易掌握"
+              ],
+              "risk": "中",
+              "analysis": "成语，说话做事合乎情理、懂事理。",
+              "explanation": "通晓人情，明白道理。例：他是个通情达理的人，不会为难你。"
             },
             {
               "word": "哄堂大笑",
@@ -2251,14 +2251,6 @@
               "explanation": ""
             },
             {
-              "word": "运动员",
-              "difficulty": "容易",
-              "error_types": [],
-              "risk": "低",
-              "analysis": "参加体育运动的人员。",
-              "explanation": ""
-            },
-            {
               "word": "训练",
               "difficulty": "容易",
               "error_types": [
@@ -2299,6 +2291,14 @@
               "risk": "高",
               "analysis": "“邀”走之+敫；请人到自己地方来。",
               "explanation": "邀是约请。邀请就是请客。写“邀”走之底，右边敫，笔画多，别漏走之。"
+            },
+            {
+              "word": "运动员",
+              "difficulty": "容易",
+              "error_types": [],
+              "risk": "低",
+              "analysis": "参加体育运动的人员。",
+              "explanation": ""
             }
           ],
           "lesson_num": 24,
@@ -2353,18 +2353,6 @@
               "risk": "低",
               "analysis": "不说话、不出声；闭口不表达。",
               "explanation": ""
-            },
-            {
-              "word": "若有所思",
-              "difficulty": "中等",
-              "error_types": [
-                "词义易混",
-                "字形易错",
-                "不易掌握"
-              ],
-              "risk": "中",
-              "analysis": "成语，好像在想什么似的；“若”草头+右。",
-              "explanation": "若是好像。若有所思就是好像心里在琢磨事情。例：他望着窗外，若有所思。"
             },
             {
               "word": "清晰",
@@ -2463,6 +2451,18 @@
               "risk": "低",
               "analysis": "声音宏大清脆。",
               "explanation": ""
+            },
+            {
+              "word": "若有所思",
+              "difficulty": "中等",
+              "error_types": [
+                "词义易混",
+                "字形易错",
+                "不易掌握"
+              ],
+              "risk": "中",
+              "analysis": "成语，好像在想什么似的；“若”草头+右。",
+              "explanation": "若是好像。若有所思就是好像心里在琢磨事情。例：他望着窗外，若有所思。"
             }
           ],
           "lesson_num": 25,
