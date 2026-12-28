@@ -62,7 +62,7 @@ PINYIN = {
     "半山腰": "bàn shān yāo", "金碧辉煌": "jīn bì huī huáng", "镜子": "jìng zi",
     "隐隐约约": "yǐn yǐn yuē yuē", "游人": "yóu rén", "狮子": "shī zi",
     "姿态": "zī tài",
-    "陵寝": "líng qǐn", "景观": "jǐng guān", "丝绸": "sī chóu",
+    "陵墓": "líng mù", "景观": "jǐng guān", "丝绸": "sī chóu",
     # 第四单元
     "虽然": "suī rán", "拳头": "quán tou", "故意": "gù yì", "神气": "shén qì",
     "忙乱": "máng luàn", "鞋子": "xié zi", "助威": "zhù wēi", "胳膊": "gē bo",
@@ -87,6 +87,15 @@ PINYIN = {
 
 def esc(s):
     return html.escape(s, quote=False)
+
+
+def sec_heading(sec):
+    """小节展示名：课文为「第N课：课名」，语文园地保持原 label。"""
+    label = sec.get("label", "")
+    title = sec.get("title")
+    if title and sec.get("type") == "lesson":
+        return f"{label}：{title}"
+    return label
 
 
 def main():
@@ -118,7 +127,7 @@ def main():
                     )
                 words_html.append(f'<span class="word"><span class="chars">{"".join(ch_html)}</span></span>')
             sections_html.append(
-                f'<div class="section-title">{esc(sec["label"])}</div>'
+                f'<div class="section-title">{esc(sec_heading(sec))}</div>'
                 f'<div class="words">{"".join(words_html)}</div>'
             )
         mistakes_html = (
@@ -146,7 +155,7 @@ def main():
         for sec in u["sections"]:
             words = "、".join(sec["words"])
             sec_lines.append(
-                f'<div class="ans-sec"><span class="ans-label">{esc(sec["label"])}</span>'
+                f'<div class="ans-sec"><span class="ans-label">{esc(sec_heading(sec))}</span>'
                 f'<span class="ans-words">{esc(words)}</span></div>'
             )
         ans_blocks.append(

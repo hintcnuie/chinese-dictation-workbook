@@ -32,17 +32,6 @@
               "explanation": ""
             },
             {
-              "word": "人山人海",
-              "difficulty": "中等",
-              "error_types": [
-                "词义易混",
-                "不易掌握"
-              ],
-              "risk": "中",
-              "analysis": "成语，形容聚集的人非常多；要和“人来人往”区分开。",
-              "explanation": "人群像山一样、像海一样，一眼望不到边，所以叫人山人海。例：春节的庙会人山人海，热闹极了。"
-            },
-            {
               "word": "顿时",
               "difficulty": "中等",
               "error_types": [
@@ -52,17 +41,6 @@
               "risk": "中",
               "analysis": "“顿”在这里表示立刻、一下子；容易和“逐渐”（慢慢）弄反。",
               "explanation": "顿时就是立刻、马上，形容时间很短。例：铃声一响，教室里顿时安静下来。注意：顿时是一下子，逐渐是一点点，意思正好相反。"
-            },
-            {
-              "word": "风平浪静",
-              "difficulty": "容易",
-              "error_types": [
-                "字形易错",
-                "不易掌握"
-              ],
-              "risk": "低",
-              "analysis": "“静”是青+争，不要少写右边的竖钩。",
-              "explanation": ""
             },
             {
               "word": "逐渐",
@@ -75,6 +53,51 @@
               "risk": "中",
               "analysis": "“渐”右边是“斩”，笔画多；词义是慢慢地、一点一点地变化。",
               "explanation": "“渐”三点水，本来指水慢慢渗入，引申为一点点变化。逐渐就是渐渐、慢慢。例：天气逐渐变冷了。和“顿时（一下子）”对比记忆。"
+            },
+            {
+              "word": "霎时",
+              "difficulty": "较难",
+              "error_types": [
+                "字形易错",
+                "词义易混",
+                "不易掌握"
+              ],
+              "risk": "高",
+              "analysis": "“霎”是雨字头，下面是“妾”，读 shà；指极短的时间，容易和“刹那（chà nà）”混写混读。",
+              "explanation": "雨字头的“霎”本来指小雨，引申为极短的一会儿。霎时就是一瞬间、一眨眼。例：乌云密布，霎时大雨倾盆。记忆：下雨（雨字头）来得快，所以时间短。不要写成“刹那”，那是另一个词。"
+            },
+            {
+              "word": "余波",
+              "difficulty": "中等",
+              "error_types": [
+                "词义易混",
+                "不易掌握"
+              ],
+              "risk": "中",
+              "analysis": "“余”是剩下的；余波指大潮过后剩下的波浪，也比喻事件结束后留下的影响。",
+              "explanation": "余就是剩余、余下。余波本来指江水退去后还在晃动的波浪。例：大潮过去了，江面上的余波还在翻滚。"
+            },
+            {
+              "word": "人山人海",
+              "difficulty": "中等",
+              "error_types": [
+                "词义易混",
+                "不易掌握"
+              ],
+              "risk": "中",
+              "analysis": "成语，形容聚集的人非常多；要和“人来人往”区分开。",
+              "explanation": "人群像山一样、像海一样，一眼望不到边，所以叫人山人海。例：春节的庙会人山人海，热闹极了。"
+            },
+            {
+              "word": "风平浪静",
+              "difficulty": "容易",
+              "error_types": [
+                "字形易错",
+                "不易掌握"
+              ],
+              "risk": "低",
+              "analysis": "“静”是青+争，不要少写右边的竖钩。",
+              "explanation": ""
             },
             {
               "word": "齐头并进",
@@ -108,32 +131,10 @@
               "risk": "中",
               "analysis": "“崩”是山+朋，“裂”是衣+列；形容响声巨大或变化剧烈。",
               "explanation": "崩是山倒塌下来，裂是土地裂开。山崩地裂就像山倒了、地开了，形容声音特别大、震动特别厉害。神话里共工怒触不周山，撞得山崩地裂。"
-            },
-            {
-              "word": "霎时",
-              "difficulty": "较难",
-              "error_types": [
-                "字形易错",
-                "词义易混",
-                "不易掌握"
-              ],
-              "risk": "高",
-              "analysis": "“霎”是雨字头，下面是“妾”，读 shà；指极短的时间，容易和“刹那（chà nà）”混写混读。",
-              "explanation": "雨字头的“霎”本来指小雨，引申为极短的一会儿。霎时就是一瞬间、一眨眼。例：乌云密布，霎时大雨倾盆。记忆：下雨（雨字头）来得快，所以时间短。不要写成“刹那”，那是另一个词。"
-            },
-            {
-              "word": "余波",
-              "difficulty": "中等",
-              "error_types": [
-                "词义易混",
-                "不易掌握"
-              ],
-              "risk": "中",
-              "analysis": "“余”是剩下的；余波指大潮过后剩下的波浪，也比喻事件结束后留下的影响。",
-              "explanation": "余就是剩余、余下。余波本来指江水退去后还在晃动的波浪。例：大潮过去了，江面上的余波还在翻滚。"
             }
           ],
-          "lesson_num": 1
+          "lesson_num": 1,
+          "title": "观潮"
         },
         {
           "type": "lesson",
@@ -148,17 +149,6 @@
               "risk": "中",
               "analysis": "“繁”笔画很多，下面是“糸”（丝），容易漏写点画。",
               "explanation": "繁就是多、茂盛。繁星就是满天密布的星星。记忆口诀：“繁”字头上每，中间藏个敏，下面一根丝（糸）。"
-            },
-            {
-              "word": "密密麻麻",
-              "difficulty": "中等",
-              "error_types": [
-                "字形易错",
-                "不易掌握"
-              ],
-              "risk": "中",
-              "analysis": "“密”是山+宓，容易和蜂蜜的“蜜”写混；形容又多又密。",
-              "explanation": "密和蜜是双胞胎：山字头的密表示空隙小、稠密；虫字底的蜜是蜂蜜。密密麻麻又多又密，用山字头的密。"
             },
             {
               "word": "忘记",
@@ -256,9 +246,21 @@
               "risk": "低",
               "analysis": "“睡”是目字旁，和眼睛有关。",
               "explanation": ""
+            },
+            {
+              "word": "密密麻麻",
+              "difficulty": "中等",
+              "error_types": [
+                "字形易错",
+                "不易掌握"
+              ],
+              "risk": "中",
+              "analysis": "“密”是山+宓，容易和蜂蜜的“蜜”写混；形容又多又密。",
+              "explanation": "密和蜜是双胞胎：山字头的密表示空隙小、稠密；虫字底的蜜是蜂蜜。密密麻麻又多又密，用山字头的密。"
             }
           ],
-          "lesson_num": 2
+          "lesson_num": 2,
+          "title": "繁星"
         }
       ]
     },
@@ -270,16 +272,6 @@
           "type": "lesson",
           "label": "第4课",
           "words": [
-            {
-              "word": "暖洋洋",
-              "difficulty": "容易",
-              "error_types": [
-                "字形易错"
-              ],
-              "risk": "低",
-              "analysis": "“洋”三点水；形容温暖。",
-              "explanation": ""
-            },
             {
               "word": "舒适",
               "difficulty": "中等",
@@ -372,9 +364,20 @@
               "risk": "中",
               "analysis": "“注”三点水，“视”示字旁；注意地看，比“看”更集中注意力。",
               "explanation": "注是集中，视是看。注视就是专心地盯着看。例：同学们注视着黑板。和“凝视”意思相近。"
+            },
+            {
+              "word": "暖洋洋",
+              "difficulty": "容易",
+              "error_types": [
+                "字形易错"
+              ],
+              "risk": "低",
+              "analysis": "“洋”三点水；形容温暖。",
+              "explanation": ""
             }
           ],
-          "lesson_num": 4
+          "lesson_num": 4,
+          "title": "一个豆荚里的五粒豆"
         },
         {
           "type": "lesson",
@@ -489,7 +492,8 @@
               "explanation": ""
             }
           ],
-          "lesson_num": 5
+          "lesson_num": 5,
+          "title": "夜间飞行的秘密"
         },
         {
           "type": "lesson",
@@ -556,6 +560,26 @@
               "explanation": ""
             },
             {
+              "word": "摆放",
+              "difficulty": "容易",
+              "error_types": [
+                "字形易错"
+              ],
+              "risk": "低",
+              "analysis": "“摆”提手旁。",
+              "explanation": ""
+            },
+            {
+              "word": "玻璃",
+              "difficulty": "中等",
+              "error_types": [
+                "字形易错"
+              ],
+              "risk": "中",
+              "analysis": "两个字都是王字旁（玉旁）；“璃”右边是离。",
+              "explanation": "玻璃是玉石一类的器物，所以用王字旁。记：王+皮=玻，王+离=璃。"
+            },
+            {
               "word": "一溜烟",
               "difficulty": "中等",
               "error_types": [
@@ -575,29 +599,10 @@
               "risk": "低",
               "analysis": "许多不同的式样或方式。",
               "explanation": ""
-            },
-            {
-              "word": "摆放",
-              "difficulty": "容易",
-              "error_types": [
-                "字形易错"
-              ],
-              "risk": "低",
-              "analysis": "“摆”提手旁。",
-              "explanation": ""
-            },
-            {
-              "word": "玻璃",
-              "difficulty": "中等",
-              "error_types": [
-                "字形易错"
-              ],
-              "risk": "中",
-              "analysis": "两个字都是王字旁（玉旁）；“璃”右边是离。",
-              "explanation": "玻璃是玉石一类的器物，所以用王字旁。记：王+皮=玻，王+离=璃。"
             }
           ],
-          "lesson_num": 6
+          "lesson_num": 6,
+          "title": "方帽子店"
         },
         {
           "type": "yuandi",
@@ -698,14 +703,6 @@
           "label": "第9课",
           "words": [
             {
-              "word": "爬山虎",
-              "difficulty": "容易",
-              "error_types": [],
-              "risk": "低",
-              "analysis": "一种攀缘在墙壁上的植物。",
-              "explanation": ""
-            },
-            {
               "word": "操场",
               "difficulty": "容易",
               "error_types": [
@@ -796,16 +793,6 @@
               "explanation": "痕是伤疤、印子，迹是脚印。痕迹就是物体留下的印儿。例：墙上有钉子的痕迹。"
             },
             {
-              "word": "瞧不起",
-              "difficulty": "中等",
-              "error_types": [
-                "词义易混"
-              ],
-              "risk": "中",
-              "analysis": "“瞧”目字旁；看不起、轻视。",
-              "explanation": ""
-            },
-            {
               "word": "牢固",
               "difficulty": "容易",
               "error_types": [
@@ -814,9 +801,28 @@
               "risk": "低",
               "analysis": "“牢”宀+牛；结实、稳固。",
               "explanation": ""
+            },
+            {
+              "word": "爬山虎",
+              "difficulty": "容易",
+              "error_types": [],
+              "risk": "低",
+              "analysis": "一种攀缘在墙壁上的植物。",
+              "explanation": ""
+            },
+            {
+              "word": "瞧不起",
+              "difficulty": "中等",
+              "error_types": [
+                "词义易混"
+              ],
+              "risk": "中",
+              "analysis": "“瞧”目字旁；看不起、轻视。",
+              "explanation": ""
             }
           ],
-          "lesson_num": 9
+          "lesson_num": 9,
+          "title": "爬山虎的脚"
         },
         {
           "type": "lesson",
@@ -919,7 +925,8 @@
               "explanation": ""
             }
           ],
-          "lesson_num": 10
+          "lesson_num": 10,
+          "title": "蟋蟀的住宅"
         }
       ]
     },
@@ -942,14 +949,6 @@
               "explanation": ""
             },
             {
-              "word": "黑乎乎",
-              "difficulty": "容易",
-              "error_types": [],
-              "risk": "低",
-              "analysis": "形容颜色发黑或光线昏暗。",
-              "explanation": ""
-            },
-            {
               "word": "翻身",
               "difficulty": "中等",
               "error_types": [
@@ -968,18 +967,6 @@
               "risk": "低",
               "analysis": "“降”左耳旁。",
               "explanation": ""
-            },
-            {
-              "word": "精疲力竭",
-              "difficulty": "较难",
-              "error_types": [
-                "词义易混",
-                "字形易错",
-                "不易掌握"
-              ],
-              "risk": "高",
-              "analysis": "“竭”立+曷；成语指精神、力气全都用完，非常疲劳。",
-              "explanation": "竭是用尽、干渴。精疲力竭就是精神和力气都耗尽了。例：跑完马拉松，他精疲力竭。近义：筋疲力尽。"
             },
             {
               "word": "飘动",
@@ -1012,18 +999,6 @@
               "explanation": ""
             },
             {
-              "word": "奔流不息",
-              "difficulty": "中等",
-              "error_types": [
-                "词义易混",
-                "字形易错",
-                "不易掌握"
-              ],
-              "risk": "中",
-              "analysis": "“息”自+心；停止。奔流不息指水奔腾流淌不停歇。",
-              "explanation": "息在这里是停止、休息，不是呼吸。奔流不息就是水流不停，也比喻永不停歇。例：长江奔流不息。"
-            },
-            {
               "word": "茂盛",
               "difficulty": "中等",
               "error_types": [
@@ -1042,9 +1017,42 @@
               "risk": "中",
               "analysis": "“整”敕+正，笔画多。",
               "explanation": ""
+            },
+            {
+              "word": "黑乎乎",
+              "difficulty": "容易",
+              "error_types": [],
+              "risk": "低",
+              "analysis": "形容颜色发黑或光线昏暗。",
+              "explanation": ""
+            },
+            {
+              "word": "精疲力竭",
+              "difficulty": "较难",
+              "error_types": [
+                "词义易混",
+                "字形易错",
+                "不易掌握"
+              ],
+              "risk": "高",
+              "analysis": "“竭”立+曷；成语指精神、力气全都用完，非常疲劳。",
+              "explanation": "竭是用尽、干渴。精疲力竭就是精神和力气都耗尽了。例：跑完马拉松，他精疲力竭。近义：筋疲力尽。"
+            },
+            {
+              "word": "奔流不息",
+              "difficulty": "中等",
+              "error_types": [
+                "词义易混",
+                "字形易错",
+                "不易掌握"
+              ],
+              "risk": "中",
+              "analysis": "“息”自+心；停止。奔流不息指水奔腾流淌不停歇。",
+              "explanation": "息在这里是停止、休息，不是呼吸。奔流不息就是水流不停，也比喻永不停歇。例：长江奔流不息。"
             }
           ],
-          "lesson_num": 11
+          "lesson_num": 11,
+          "title": "盘古开天地"
         },
         {
           "type": "lesson",
@@ -1059,17 +1067,6 @@
               "risk": "低",
               "analysis": "“喷”口+贲；液体气体受压射出。",
               "explanation": ""
-            },
-            {
-              "word": "气急败坏",
-              "difficulty": "中等",
-              "error_types": [
-                "词义易混",
-                "不易掌握"
-              ],
-              "risk": "中",
-              "analysis": "成语，形容又慌张又恼怒，上气不接下气。",
-              "explanation": "上气不接下气，狼狈不堪。例：他没找到钥匙，气急败坏地直跺脚。"
             },
             {
               "word": "严厉",
@@ -1186,9 +1183,21 @@
               "risk": "低",
               "analysis": "取得、得到。",
               "explanation": ""
+            },
+            {
+              "word": "气急败坏",
+              "difficulty": "中等",
+              "error_types": [
+                "词义易混",
+                "不易掌握"
+              ],
+              "risk": "中",
+              "analysis": "成语，形容又慌张又恼怒，上气不接下气。",
+              "explanation": "上气不接下气，狼狈不堪。例：他没找到钥匙，气急败坏地直跺脚。"
             }
           ],
-          "lesson_num": 13
+          "lesson_num": 13,
+          "title": "普罗米修斯"
         },
         {
           "type": "yuandi",
@@ -1300,18 +1309,6 @@
               "explanation": ""
             },
             {
-              "word": "无可奈何",
-              "difficulty": "中等",
-              "error_types": [
-                "词义易混",
-                "字形易错",
-                "不易掌握"
-              ],
-              "risk": "中",
-              "analysis": "成语，没有一点办法；“奈”大+示。",
-              "explanation": "奈何就是怎么办。无可奈何就是没有办法、只能这样。例：他赖着不走，我无可奈何。"
-            },
-            {
               "word": "身躯",
               "difficulty": "容易",
               "error_types": [
@@ -1401,9 +1398,22 @@
               "risk": "低",
               "analysis": "“勇”甬+力；敢作敢为的气魄。",
               "explanation": ""
+            },
+            {
+              "word": "无可奈何",
+              "difficulty": "中等",
+              "error_types": [
+                "词义易混",
+                "字形易错",
+                "不易掌握"
+              ],
+              "risk": "中",
+              "analysis": "成语，没有一点办法；“奈”大+示。",
+              "explanation": "奈何就是怎么办。无可奈何就是没有办法、只能这样。例：他赖着不走，我无可奈何。"
             }
           ],
-          "lesson_num": 15
+          "lesson_num": 15,
+          "title": "麻雀"
         },
         {
           "type": "lesson",
@@ -1474,16 +1484,6 @@
               "explanation": "纪念是把人或事留在记忆里。例：种一棵树纪念毕业。注意“纪念”的记是言字旁。"
             },
             {
-              "word": "笑呵呵",
-              "difficulty": "容易",
-              "error_types": [
-                "字形易错"
-              ],
-              "risk": "低",
-              "analysis": "“呵”口+可；形容笑。",
-              "explanation": ""
-            },
-            {
               "word": "鼓舞",
               "difficulty": "中等",
               "error_types": [
@@ -1492,9 +1492,20 @@
               "risk": "中",
               "analysis": "“鼓”壴+支；使振作起来，增强信心。",
               "explanation": ""
+            },
+            {
+              "word": "笑呵呵",
+              "difficulty": "容易",
+              "error_types": [
+                "字形易错"
+              ],
+              "risk": "低",
+              "analysis": "“呵”口+可；形容笑。",
+              "explanation": ""
             }
           ],
-          "lesson_num": 16
+          "lesson_num": 16,
+          "title": "爬天都峰"
         }
       ]
     },
@@ -1506,18 +1517,6 @@
           "type": "lesson",
           "label": "第17课",
           "words": [
-            {
-              "word": "崇山峻岭",
-              "difficulty": "较难",
-              "error_types": [
-                "字形易错",
-                "词义易混",
-                "不易掌握"
-              ],
-              "risk": "高",
-              "analysis": "“崇”山+宗，“峻”山+夋；形容高大陡峭的山岭。",
-              "explanation": "崇是高，峻是山又高又陡。崇山峻岭就是又高又险的山。例：长城蜿蜒在崇山峻岭之间。"
-            },
             {
               "word": "盘旋",
               "difficulty": "中等",
@@ -1634,9 +1633,22 @@
               "risk": "中",
               "analysis": "“迹”走之；想象不到的、不平凡的事情。",
               "explanation": ""
+            },
+            {
+              "word": "崇山峻岭",
+              "difficulty": "较难",
+              "error_types": [
+                "字形易错",
+                "词义易混",
+                "不易掌握"
+              ],
+              "risk": "高",
+              "analysis": "“崇”山+宗，“峻”山+夋；形容高大陡峭的山岭。",
+              "explanation": "崇是高，峻是山又高又陡。崇山峻岭就是又高又险的山。例：长城蜿蜒在崇山峻岭之间。"
             }
           ],
-          "lesson_num": 17
+          "lesson_num": 17,
+          "title": "长城"
         },
         {
           "type": "lesson",
@@ -1671,17 +1683,6 @@
               "explanation": ""
             },
             {
-              "word": "神清气爽",
-              "difficulty": "中等",
-              "error_types": [
-                "词义易混",
-                "不易掌握"
-              ],
-              "risk": "中",
-              "analysis": "成语，形容人神志清爽、心情舒畅。",
-              "explanation": "神情清朗，空气爽快。例：爬上山顶，只觉得神清气爽。"
-            },
-            {
               "word": "建筑",
               "difficulty": "容易",
               "error_types": [
@@ -1704,28 +1705,6 @@
               "explanation": "耸是高起、直立。耸立多指山峰、建筑高高直立。例：高塔耸立在山顶。"
             },
             {
-              "word": "半山腰",
-              "difficulty": "容易",
-              "error_types": [
-                "字形易错"
-              ],
-              "risk": "低",
-              "analysis": "“腰”月+要；山体中部。",
-              "explanation": ""
-            },
-            {
-              "word": "金碧辉煌",
-              "difficulty": "较难",
-              "error_types": [
-                "字形易错",
-                "词义易混",
-                "不易掌握"
-              ],
-              "risk": "高",
-              "analysis": "“碧”王+白+石，“辉煌”火字旁；形容建筑物等华丽耀眼、光彩夺目。",
-              "explanation": "金碧是国画里的青绿和金粉，辉煌是火光闪耀。金碧辉煌形容宫殿装修华丽、光彩照人。例：故宫大殿金碧辉煌。"
-            },
-            {
               "word": "镜子",
               "difficulty": "容易",
               "error_types": [
@@ -1733,17 +1712,6 @@
               ],
               "risk": "低",
               "analysis": "“镜”金字旁+竟。",
-              "explanation": ""
-            },
-            {
-              "word": "隐隐约约",
-              "difficulty": "中等",
-              "error_types": [
-                "词义易混",
-                "不易掌握"
-              ],
-              "risk": "中",
-              "analysis": "看起来或听起来不很清楚、感觉不明显。",
               "explanation": ""
             },
             {
@@ -1777,24 +1745,69 @@
               "risk": "中",
               "analysis": "姿势；态度、气度。",
               "explanation": ""
+            },
+            {
+              "word": "半山腰",
+              "difficulty": "容易",
+              "error_types": [
+                "字形易错"
+              ],
+              "risk": "低",
+              "analysis": "“腰”月+要；山体中部。",
+              "explanation": ""
+            },
+            {
+              "word": "神清气爽",
+              "difficulty": "中等",
+              "error_types": [
+                "词义易混",
+                "不易掌握"
+              ],
+              "risk": "中",
+              "analysis": "成语，形容人神志清爽、心情舒畅。",
+              "explanation": "神情清朗，空气爽快。例：爬上山顶，只觉得神清气爽。"
+            },
+            {
+              "word": "金碧辉煌",
+              "difficulty": "较难",
+              "error_types": [
+                "字形易错",
+                "词义易混",
+                "不易掌握"
+              ],
+              "risk": "高",
+              "analysis": "“碧”王+白+石，“辉煌”火字旁；形容建筑物等华丽耀眼、光彩夺目。",
+              "explanation": "金碧是国画里的青绿和金粉，辉煌是火光闪耀。金碧辉煌形容宫殿装修华丽、光彩照人。例：故宫大殿金碧辉煌。"
+            },
+            {
+              "word": "隐隐约约",
+              "difficulty": "中等",
+              "error_types": [
+                "词义易混",
+                "不易掌握"
+              ],
+              "risk": "中",
+              "analysis": "看起来或听起来不很清楚、感觉不明显。",
+              "explanation": ""
             }
           ],
-          "lesson_num": 18
+          "lesson_num": 18,
+          "title": "颐和园"
         },
         {
           "type": "yuandi",
           "label": "第六单元语文园地",
           "words": [
             {
-              "word": "陵寝",
+              "word": "陵墓",
               "difficulty": "较难",
               "error_types": [
                 "字形易错",
                 "词义易混"
               ],
               "risk": "高",
-              "analysis": "“陵”左耳旁+夌，“寝”宀头；陵寝指帝王的坟墓及墓地宫殿。",
-              "explanation": "陵是大土山，也指高大的坟墓；寝本来是卧室，陵寝即墓葬的宫殿。这是和古代帝王陵墓有关的词语。"
+              "analysis": "“陵”是左耳旁，“墓”上半是“莫”、下面是“土”；陵墓指帝王、诸侯的坟墓。",
+              "explanation": "陵本来指高大的土山，也指高大的坟墓；陵墓就是帝王或诸侯的坟墓。本单元学习长城、颐和园、秦兵马俑等文化遗产，陵墓也是古代建筑与文化遗产的一类。"
             },
             {
               "word": "景观",
@@ -1941,7 +1954,8 @@
               "explanation": "缘本来是衣服的边，引申为缘故、缘分。无缘无故就是毫无原因。例：他无缘无故发了脾气。"
             }
           ],
-          "lesson_num": 20
+          "lesson_num": 20,
+          "title": "牛和鹅"
         },
         {
           "type": "lesson",
@@ -2086,7 +2100,8 @@
               "explanation": "垂是低下，丧是情绪低落。垂头丧气就是耷拉着脑袋，没精打采。例：比赛输了，他垂头丧气地回来。反义：昂首挺胸。"
             }
           ],
-          "lesson_num": 21
+          "lesson_num": 21,
+          "title": "一只窝囊的大老虎"
         },
         {
           "type": "yuandi",
@@ -2286,7 +2301,8 @@
               "explanation": "邀是约请。邀请就是请客。写“邀”走之底，右边敫，笔画多，别漏走之。"
             }
           ],
-          "lesson_num": 24
+          "lesson_num": 24,
+          "title": "我将无我，不负人民"
         },
         {
           "type": "lesson",
@@ -2449,7 +2465,8 @@
               "explanation": ""
             }
           ],
-          "lesson_num": 25
+          "lesson_num": 25,
+          "title": "为中华之崛起而读书"
         }
       ]
     }
